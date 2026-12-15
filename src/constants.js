@@ -8,7 +8,8 @@ export const COUPANG_URL =
 
 export const VETALIS_URL = 'https://www.vetalis.fr';
 
-export const AGROKOREA_URL = 'http://www.agrokorea.kr';
+// 구 도메인 agrokorea.kr(TLS 만료·리다이렉트 응답) 대신 현행 공식 도메인을 사용한다.
+export const AGROKOREA_URL = 'https://www.agrokorea.net';
 
 export const CONTACT = {
     tel: '02-6949-5708',

@@ -172,6 +172,37 @@ export const translations = {
       step3Desc1: "(사용 후 밀봉)",
       step3Desc2: "유통기한: 제조일로부터 18개월"
     },
+    faq: {
+      badge: "FAQ",
+      title: "자주 묻는 질문",
+      subtitle: "베타콜의 급여 방법·성분·등록 정보·구매처를 한 번에 확인하세요.",
+      items: [
+        {
+          q: "베타콜(Vetacol)은 언제, 어떻게 급여하나요?",
+          a: "송아지 출생 직후 가능한 한 빨리 15ml 시린지 1개를 입안 안쪽에 직접 짜서 급여합니다. 초유 섭취가 부족하거나 허약한 송아지는 6~12시간 후 1회 추가 급여를 권장합니다."
+        },
+        {
+          q: "베타콜에는 어떤 성분이 들어 있나요?",
+          a: "초유·유청단백질·중쇄지방산(MCT)과 바실러스 2종(서브틸리스·리체니포미스), 비타민 A·C·D3·E, 아연·망간·구리 글리시네이트와 셀레늄, 치커리 이눌린·카라멜을 담은 5대 복합 포뮬러입니다."
+        },
+        {
+          q: "로타갈(ROTAGAL) 백신과 함께 사용해도 되나요?",
+          a: "네. 임신우가 분만 전 로타갈 백신을 접종하면 초유 내 특이 항체가를 높일 수 있고, 송아지는 출생 직후 베타콜 15ml로 면역글로불린(IgG)과 MCT 에너지를 보충할 수 있습니다. 백신 접종은 수의사 지도에 따라 진행하세요."
+        },
+        {
+          q: "제조원과 사료 성분등록번호는 어떻게 되나요?",
+          a: "프랑스 VETALIS Laboratoire(제조소 승인번호 α FR 16089043)가 제조한 완제품을 (주)엘켐코바이오가 수입하고 (주)한국아그로가 판매합니다. 사료의 성분등록번호는 제 서울-16019호이며, 동물용 의약품이 아닌 양축용 영양보충제(특수배합사료)입니다."
+        },
+        {
+          q: "보관 방법과 유통기한은 어떻게 되나요?",
+          a: "직사광선을 피해 건냉한 곳에 차광 보관하고, 개봉 후에는 밀봉하여 가능한 한 빨리 사용합니다. 유통기한은 제조일로부터 18개월입니다."
+        },
+        {
+          q: "베타콜은 어디에서 구매할 수 있나요?",
+          a: "쿠팡 공식 스토어에서 15ml 시린지 제품을 구매할 수 있습니다. 대량 구매와 농장 맞춤 상담은 (주)한국아그로 02-6949-5708로 문의하세요."
+        }
+      ]
+    },
     cta: {
       leftBadge: "⚡ 쿠팡 로켓/택배 빠른 배송",
       leftTitle1: "쿠팡 공식 스토어에서",
@@ -195,7 +226,7 @@ export const translations = {
       phone2: "📱 모바일 상담:",
       phone1Val: "02-6949-5708",
       phone2Val: "010-5407-5708",
-      web: "🌐 공식 웹사이트: www.agrokorea.kr",
+      web: "🌐 공식 웹사이트: www.agrokorea.net",
       footerNote1: "* 평일 09:00 ~ 18:00 (주말/공휴일 휴무)",
       footerNote2: "* 전국 농장 맞춤 컨설팅 지원",
       visitBtn: "웹사이트 방문"
@@ -440,6 +471,37 @@ export const translations = {
       step3Desc1: "(Seal tightly after use)",
       step3Desc2: "Shelf life: 18 months from manufacture date"
     },
+    faq: {
+      badge: "FAQ",
+      title: "Frequently Asked Questions",
+      subtitle: "Feeding, ingredients, registration and where to buy Vetacol — answered briefly.",
+      items: [
+        {
+          q: "When and how should VETACOL be given?",
+          a: "Give one 15 ml syringe directly into the back of the calf's mouth as soon as possible after birth. If colostrum intake is low or the calf is weak, a second syringe 6–12 hours later is recommended."
+        },
+        {
+          q: "What is in VETACOL?",
+          a: "A five-part formula: colostrum, whey protein and MCT; two Bacillus strains (subtilis and licheniformis); vitamins A, C, D3 and E; zinc, manganese and copper glycinate with selenium; and chicory inulin with caramel."
+        },
+        {
+          q: "Can it be used together with the ROTAGAL vaccine?",
+          a: "Yes. Vaccinating the dam with ROTAGAL before calving raises specific antibody levels in her colostrum, and VETACOL 15 ml supplies immunoglobulins (IgG) and MCT energy right after birth. Vaccination follows your veterinarian's direction."
+        },
+        {
+          q: "Who manufactures VETACOL and what is its feed registration number?",
+          a: "VETALIS Laboratoire (France, establishment approval α FR 16089043) manufactures it; Elchemcobio Co., Ltd. imports it and Korea Agro Co., Ltd. sells it. The feed ingredient registration number is Seoul-16019. It is a nutritional supplement (special compound feed), not a veterinary medicine."
+        },
+        {
+          q: "How should it be stored and what is the shelf life?",
+          a: "Store in a cool, dark, dry place, keep it sealed after opening and use it as soon as possible. Shelf life is 18 months from the manufacturing date."
+        },
+        {
+          q: "Where can I buy VETACOL?",
+          a: "It is sold in the official Coupang store in Korea. For bulk orders or farm-specific advice, call Korea Agro Co., Ltd. at +82-2-6949-5708."
+        }
+      ]
+    },
     cta: {
       leftBadge: "⚡ Coupang Fast Rocket/Express Shipping",
       leftTitle1: "On Coupang Official Store:",
@@ -463,7 +525,7 @@ export const translations = {
       phone2: "📱 Mobile / WhatsApp:",
       phone1Val: "+82-2-6949-5708",
       phone2Val: "+82-10-5407-5708",
-      web: "🌐 Official Website: www.agrokorea.kr",
+      web: "🌐 Official Website: www.agrokorea.net",
       footerNote1: "* Mon-Fri 09:00 ~ 18:00 KST (Closed Weekends/Holidays)",
       footerNote2: "* International export & farm consultation available",
       visitBtn: "Visit Website"
@@ -708,6 +770,37 @@ export const translations = {
       step3Desc1: "(Bien refermer après usage)",
       step3Desc2: "Durée de conservation : 18 mois à compter de la date de fabrication"
     },
+    faq: {
+      badge: "FAQ",
+      title: "Questions fréquentes",
+      subtitle: "Administration, composition, enregistrement et achat du Vetacol — en bref.",
+      items: [
+        {
+          q: "Quand et comment administrer VETACOL ?",
+          a: "Administrez une seringue de 15 ml directement au fond de la gueule du veau dès que possible après la naissance. Si la prise de colostrum est insuffisante ou si le veau est faible, une seconde seringue 6 à 12 heures plus tard est recommandée."
+        },
+        {
+          q: "Quelle est la composition du VETACOL ?",
+          a: "Une formule à cinq composantes : colostrum, protéines de lactosérum et MCT ; deux souches de Bacillus (subtilis et licheniformis) ; vitamines A, C, D3 et E ; zinc, manganèse et cuivre sous forme de glycinates avec sélénium ; inuline de chicorée et caramel."
+        },
+        {
+          q: "Peut-il être utilisé avec le vaccin ROTAGAL ?",
+          a: "Oui. La vaccination de la mère avec ROTAGAL avant le vêlage augmente le taux d'anticorps spécifiques du colostrum ; le VETACOL apporte ensuite 15 ml d'immunoglobulines (IgG) et d'énergie MCT au veau. La vaccination suit l'avis du vétérinaire."
+        },
+        {
+          q: "Qui fabrique le VETACOL et quel est son numéro d'enregistrement ?",
+          a: "VETALIS Laboratoire (France, agrément d'établissement α FR 16089043) le fabrique ; Elchemcobio Co., Ltd. l'importe et Korea Agro Co., Ltd. le distribue. Numéro d'enregistrement des ingrédients : Séoul-16019. Il s'agit d'un complément nutritionnel (aliment composé spécial) et non d'un médicament vétérinaire."
+        },
+        {
+          q: "Comment le conserver et quelle est la durée de conservation ?",
+          a: "Conservez à l'abri de la lumière, au frais et au sec, refermez après ouverture et utilisez le produit rapidement. Durée de conservation : 18 mois à partir de la date de fabrication."
+        },
+        {
+          q: "Où acheter le VETACOL ?",
+          a: "Il est vendu dans la boutique officielle Coupang en Corée. Pour les commandes en gros ou un conseil adapté à votre élevage, appelez Korea Agro Co., Ltd. au +82-2-6949-5708."
+        }
+      ]
+    },
     cta: {
       leftBadge: "⚡ Expédition rapide Coupang Rocket/Express",
       leftTitle1: "Sur la boutique officielle Coupang :",
@@ -731,7 +824,7 @@ export const translations = {
       phone2: "📱 Mobile / WhatsApp :",
       phone1Val: "+82-2-6949-5708",
       phone2Val: "+82-10-5407-5708",
-      web: "🌐 Site officiel : www.agrokorea.kr",
+      web: "🌐 Site officiel : www.agrokorea.net",
       footerNote1: "* En semaine 09:00 ~ 18:00 KST (Fermé les week-ends/jours fériés)",
       footerNote2: "* Consultation internationale & export disponible",
       visitBtn: "Visiter le site web"
