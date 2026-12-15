@@ -11,6 +11,7 @@
     <meta name="description" content="출생 직후 송아지 생존 골든타임! 제임스 홍 고문수의사팀과 (주)한국아그로가 제안하는 5대 복합 혁신 포뮬러(초유·유청·바실러스·MCT·비타민). 15ml 시린지로 간편하게 급여하세요." />
     <meta name="keywords" content="베타콜, Vetacol, 송아지 영양제, 송아지 설사, 송아지 초유, 초유 면역글로불린, 한국아그로, 제임스홍, 송아지 시린지, 소 영양제, 로타갈" />
     <meta name="author" content="(주)한국아그로" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
 
     <!-- Open Graph (카카오톡, 네이버 블로그, 페이스북 링크 미리보기) -->
     <meta property="og:type" content="website" />
@@ -33,52 +34,144 @@
     <meta name="theme-color" content="#00513b" />
     <link rel="canonical" href="https://vetacol.kr/" />
 
-    <!-- Structured Data (JSON-LD) E-E-A-T Graph -->
+    <!-- Structured Data (JSON-LD) E-E-A-T Graph
+         - FAQPage는 화면 FAQ 섹션(src/components/FaqSection.jsx, 번역 파일의 faq 블록)과 1:1 일치해야 한다.
+         - 한국아그로는 https://www.agrokorea.net/#organization 허브 노드를 @id로 참조한다. -->
     <script id="geo-dynamic-schema" type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "Organization",
+          "@id": "https://www.agrokorea.net/#organization",
+          "name": "(주)한국아그로",
+          "alternateName": "Korea Agro Co., Ltd.",
+          "url": "https://www.agrokorea.net/",
+          "telephone": "+82-2-6949-5708",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "큰우물로 75 성지빌딩 1506호",
+            "addressLocality": "마포구",
+            "addressRegion": "서울특별시",
+            "postalCode": "04128",
+            "addressCountry": "KR"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://vetacol.kr/#website",
+          "url": "https://vetacol.kr/",
+          "name": "베타콜(VETACOL) 공식 사이트",
+          "inLanguage": "ko-KR",
+          "publisher": { "@id": "https://www.agrokorea.net/#organization" }
+        },
+        {
           "@type": "Product",
           "@id": "https://vetacol.kr/#product",
-          "name": "베타콜 (Vetacol) 신생 송아지 초유 면역 영양제",
-          "image": "https://vetacol.kr/og_image.png",
+          "name": "베타콜 (VETACOL) 신생 송아지 초유 면역 영양제 15ml 시린지",
+          "alternateName": "Vetacol",
+          "image": ["https://vetacol.kr/og_image.png"],
           "description": "출생 직후 신생 송아지 생존 골든타임 15ml 경구 시린지! 초유 면역글로불린(IgG)·유청단백·바실러스 생균·MCT 중쇄지방산·비타민 5대 복합 포뮬러.",
           "brand": {
             "@type": "Brand",
-            "name": "Vetacol (베타콜)"
+            "name": "VETACOL (베타콜)"
           },
+          "category": "동물용 보조사료 > 양축용 영양보충제(특수배합사료)",
           "manufacturer": {
             "@type": "Organization",
-            "@id": "https://www.agrokorea.net/#organization",
-            "name": "(주)한국아그로",
-            "url": "https://www.agrokorea.net/"
+            "name": "VETALIS Laboratoire",
+            "url": "https://www.vetalis.fr"
           },
+          "audience": {
+            "@type": "BusinessAudience",
+            "audienceType": "한우·젖소 번식 농가, 수의사"
+          },
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "사료의 성분등록번호",
+              "value": "제 서울-16019호"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "제조원",
+              "value": "VETALIS Laboratoire (프랑스, 제조소 승인번호 α FR 16089043)"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "수입원",
+              "value": "(주)엘켐코바이오"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "판매원",
+              "value": "(주)한국아그로"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "포장 단위",
+              "value": "15ml 경구 시린지"
+            }
+          ],
           "offers": {
             "@type": "Offer",
             "url": "https://vetacol.kr/",
             "priceCurrency": "KRW",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "seller": { "@id": "https://www.agrokorea.net/#organization" }
           }
         },
         {
           "@type": "FAQPage",
           "@id": "https://vetacol.kr/#faq",
+          "isPartOf": { "@id": "https://vetacol.kr/#website" },
           "mainEntity": [
             {
               "@type": "Question",
               "name": "베타콜(Vetacol)은 언제, 어떻게 급여하나요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "송아지 출생 직후 골든타임(분만 후 6시간 이내)에 15ml 경구 시린지 1개를 입안에 직접 짜서 급여하며, 허약 송아지나 환절기 설사 위험 시 추가 급여합니다."
+                "text": "송아지 출생 직후 가능한 한 빨리 15ml 시린지 1개를 입안 안쪽에 직접 짜서 급여합니다. 초유 섭취가 부족하거나 허약한 송아지는 6~12시간 후 1회 추가 급여를 권장합니다."
               }
             },
             {
               "@type": "Question",
-              "name": "로타갈 백신과 베타콜을 함께 사용하면 어떤 시너지가 있나요?",
+              "name": "베타콜에는 어떤 성분이 들어 있나요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "임신우 분만 전 로타갈(Rotagal) 원샷 백신 접종으로 초유 내 특이 항체 역가를 높이고, 송아지 출생 직후 베타콜(Vetacol) 15ml 시린지로 즉각적인 IgG 면역글로불린과 MCT 에너지를 공급하면 신생 송아지 설사 및 폐사율을 입체적으로 방어할 수 있습니다."
+                "text": "초유·유청단백질·중쇄지방산(MCT)과 바실러스 2종(서브틸리스·리체니포미스), 비타민 A·C·D3·E, 아연·망간·구리 글리시네이트와 셀레늄, 치커리 이눌린·카라멜을 담은 5대 복합 포뮬러입니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "로타갈(ROTAGAL) 백신과 함께 사용해도 되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 임신우가 분만 전 로타갈 백신을 접종하면 초유 내 특이 항체가를 높일 수 있고, 송아지는 출생 직후 베타콜 15ml로 면역글로불린(IgG)과 MCT 에너지를 보충할 수 있습니다. 백신 접종은 수의사 지도에 따라 진행하세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "제조원과 사료 성분등록번호는 어떻게 되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "프랑스 VETALIS Laboratoire(제조소 승인번호 α FR 16089043)가 제조한 완제품을 (주)엘켐코바이오가 수입하고 (주)한국아그로가 판매합니다. 사료의 성분등록번호는 제 서울-16019호이며, 동물용 의약품이 아닌 양축용 영양보충제(특수배합사료)입니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "보관 방법과 유통기한은 어떻게 되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "직사광선을 피해 건냉한 곳에 차광 보관하고, 개봉 후에는 밀봉하여 가능한 한 빨리 사용합니다. 유통기한은 제조일로부터 18개월입니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "베타콜은 어디에서 구매할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "쿠팡 공식 스토어에서 15ml 시린지 제품을 구매할 수 있습니다. 대량 구매와 농장 맞춤 상담은 (주)한국아그로 02-6949-5708로 문의하세요."
               }
             }
           ]
@@ -86,22 +179,6 @@
       ]
     }
     </script>
-    <script id="geo-weekly-ld" type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "신생 송아지 초유 면역글로불린 시린지 골든타임 관리 요령은?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "출생 후 6시간 이내에 초유 면역글로불린(IgG), 유청단백, MCT 에너지, 바실러스 생균이 함유된 15ml 시린지를 경구 급여하여 수동면역과 기립 에너지를 동시에 확보합니다."
-      }
-    }
-  ]
-}
-</script>
 </head>
   <body>
     <div id="root"></div>

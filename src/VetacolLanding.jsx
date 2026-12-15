@@ -7,12 +7,15 @@ import GoldenTimeTimer from './components/GoldenTimeTimer';
 import StickyBottomCTA from './components/StickyBottomCTA';
 import SkipNav from './components/SkipNav';
 import AccessibilityWidget from './components/AccessibilityWidget';
+import FaqSection from './components/FaqSection';
 
 
 
 const VetacolLanding = () => {
   // 브라우저 언어 자동 감지 및 localStorage 저장값 복원
   const detectLang = () => {
+    // 프리렌더(SSR)에는 window/localStorage가 없다 → 한국어 기본값
+    if (typeof window === 'undefined') return 'ko';
     try {
       const saved = localStorage.getItem('vetacol_lang');
       if (saved && (saved === 'ko' || saved === 'en' || saved === 'fr')) {
@@ -480,7 +483,10 @@ const VetacolLanding = () => {
           </div>
         </section>
 
-        {/* 7. 쿠팡 공식 구매 & 1:1 상담 안내 (투트랙 CTA) */}
+        {/* 8. 자주 묻는 질문 (FAQPage 구조화 데이터와 1:1 일치) */}
+        <FaqSection t={t} />
+
+        {/* 8-1. 쿠팡 공식 구매 & 1:1 상담 안내 (투트랙 CTA) */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* 좌측: 쿠팡 온라인 즉시 구매 */}
           <div className="bg-gradient-to-br from-amber-700 via-amber-600 to-yellow-600 rounded-3xl p-8 text-white shadow-2xl flex flex-col justify-between border border-yellow-300/40 relative overflow-hidden group">
@@ -592,7 +598,7 @@ const VetacolLanding = () => {
             <p className="leading-relaxed">
               {t.footer.address}<br />
               {t.footer.tel}<br />
-              {t.footer.web} <a href={AGROKOREA_URL} className="text-emerald-400 hover:underline">www.agrokorea.kr</a>
+              {t.footer.web} <a href={AGROKOREA_URL} className="text-emerald-400 hover:underline">www.agrokorea.net</a>
             </p>
           </div>
           <div className="space-y-1 text-slate-400">

@@ -28,6 +28,9 @@ dist-ssr
 *.xlsx
 *.xls
 *.txt
+# 예외: 크롤러용 robots.txt / llms.txt 는 배포되어야 한다
+!public/llms.txt
+!public/robots.txt
 *.py
 .env*
 src/.env*

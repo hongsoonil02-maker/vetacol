@@ -1,0 +1,41 @@
+# robots.txt — https://vetacol.kr/ (베타콜, (주)한국아그로)
+# 단일 랜딩페이지이므로 전체 허용. AI 크롤러는 아래에 명시적으로 허용한다.
+
+User-agent: *
+Allow: /
+
+# ---- AI 검색·생성형 엔진 (GEO/AEO) 명시 허용 ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://vetacol.kr/sitemap.xml
