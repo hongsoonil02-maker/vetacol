@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
-const CYCLE_SECONDS = 3 * 3600;
+// 출생 직후 면역글로불린(IgG) 흡수 골든타임(6시간)과 타이머 주기를 일치시킨다.
+const CYCLE_SECONDS = 6 * 3600;
 const STORAGE_KEY = 'vetacol_golden_timer_start';
 
 function getInitialSeconds() {

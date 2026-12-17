@@ -345,7 +345,7 @@ const VetacolLanding = () => {
               controls
               preload="metadata"
               playsInline
-              poster="./og_image.png"
+              poster="./og_image.jpg"
             >
               <source src="./vetacol_video3.mp4" type="video/mp4" />
               {t.video.noSupport}

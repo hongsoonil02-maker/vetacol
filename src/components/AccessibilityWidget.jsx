@@ -96,7 +96,11 @@ const AccessibilityWidget = ({ t }) => {
   const decreaseFont = () => update({ fontLevel: Math.max(0, fontLevel - 1) });
   const increaseFont = () => update({ fontLevel: Math.min(2, fontLevel + 1) });
 
-  const fontLabel = ["기본", "크게", "더 크게"][fontLevel];
+  const fontLabel = [
+    a11y.fontSizeDefault || "기본",
+    a11y.fontSizeLarge || "크게",
+    a11y.fontSizeXLarge || "더 크게",
+  ][fontLevel];
 
   // Escape 키로 패널 닫기
   useEffect(() => {
