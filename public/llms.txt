@@ -56,3 +56,8 @@
 - 파보겔(PARVOGEL, 신생아 설사 치료 보조제): https://parvogel.kr/
 - 몬스멕타(MONSMECTA, 장 점막 보호 솔루션): https://monsmecta.kr/
 - 에스앤제이동물병원: https://snj-vet.com/
+
+## GEO 구조화 인사이트 및 사이트맵
+
+- GEO 구조화 인사이트: https://vetacol.kr/geo_insights.json
+- 사이트맵: https://vetacol.kr/sitemap.xml
