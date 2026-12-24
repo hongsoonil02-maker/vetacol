@@ -535,7 +535,7 @@ export const translations = {
     },
     footer: {
       company: "Agrokorea Co., Ltd. | Advisor Dr. James Hong",
-      address: "Room 1506, Seongji Bldg, 75 Keunuemul-ro, Mapo-gu, Seoul, Republic of Korea",
+      address: "Room 1506, Seongji Bldg, 75 Keunumul-ro, Mapo-gu, Seoul, Republic of Korea",
       tel: "TEL: +82-2-6949-5708 | Mobile: +82-10-5407-5708",
       web: "Website:",
       manufacturer: "Manufacturer:",
@@ -837,7 +837,7 @@ export const translations = {
     },
     footer: {
       company: "Agrokorea Co., Ltd. | Conseiller Dr. James Hong",
-      address: "Bureau 1506, Bâtiment Seongji, 75 Keunuemul-ro, Mapo-gu, Séoul, République de Corée",
+      address: "Bureau 1506, Bâtiment Seongji, 75 Keunumul-ro, Mapo-gu, Séoul, République de Corée",
       tel: "TÉL : +82-2-6949-5708 | Mobile : +82-10-5407-5708",
       web: "Site web :",
       manufacturer: "Fabricant :",

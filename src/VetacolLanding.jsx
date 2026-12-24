@@ -206,7 +206,7 @@ const VetacolLanding = () => {
         </div>
       </nav>
 
-      {/* 3시간 골든타임 시계 타이머 */}
+      {/* 6시간 골든타임 시계 타이머 */}
       <div className="max-w-6xl mx-auto px-4 sm:px-8" aria-label="골든타임 카운트다운">
         <GoldenTimeTimer t={t} />
       </div>
