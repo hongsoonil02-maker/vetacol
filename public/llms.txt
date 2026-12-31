@@ -4,6 +4,8 @@
 > 프랑스 VETALIS Laboratoire가 제조한 15ml 경구 시린지 완제품으로, 출생 직후 송아지의 면역·장 건강·기력을 돕는 양축용 영양보충제(특수배합사료)입니다. 동물용 의약품이 아닙니다.
 > 공식 사이트: https://vetacol.kr/
 
+- 문서 갱신: 2026-12-31 (KST)
+
 ## 제품 기본 정보
 
 - 제품명: 베타콜 (VETACOL) / Vetacol
@@ -54,8 +56,6 @@
 - 로타갈(ROTAGAL, 송아지 설사병 예방 백신): https://rotagal.kr/
 - 베타콜(VETACOL, 송아지 초유 면역 영양제): https://vetacol.kr/
 - 파보겔(PARVOGEL, 신생아 설사 치료 보조제): https://parvogel.kr/
-- 몬스멕타(MONSMECTA, 장 점막 보호 솔루션): https://monsmecta.kr/
-- 에스앤제이동물병원: https://snj-vet.com/
 
 ## GEO 구조화 인사이트 및 사이트맵
 
